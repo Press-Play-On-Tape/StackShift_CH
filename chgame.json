@@ -1,0 +1,16 @@
+{
+  "id": "stackshift",
+  "title": "STACK SHIFT",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Columns of three blocks fall into the well. Shift them, turn them round, and line up colours across a row or down a column to clear them. Break the rocks with matches beside them, and clear the whole deck for a bonus. Easy, Hard and Timer modes.",
+  "genre": "Puzzle",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "LEFT / RIGHT", "action": "Shift the column; in the menus, choose"},
+    {"control": "A / B", "action": "Turn the column's blocks down / up; start, confirm"},
+    {"control": "UP", "action": "Drop the column"},
+    {"control": "DOWN", "action": "Speed the column's fall"},
+    {"control": "START", "action": "Pause: choose the music tape (hold 3 s: back to the game menu)"}
+  ]
+}
